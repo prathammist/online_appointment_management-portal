@@ -6,7 +6,7 @@ A simple, clean, and modern doctor appointment booking system built with Next.js
 
 This project is a mini full-stack web application that allows users to book appointments with doctors seamlessly. It includes a public booking interface for patients and a secure admin panel with analytics for managing all appointments.
 
-It was built as an assignment / practice project while learning MERN & Next.js, but the structure and codebase follow real-world architecture and can easily be extended into a full system.
+It is built as an assignment / practice project while learning MERN & Next.js, but the structure and codebase follow real-world architecture and can easily be extended into a full system.
 
  Features
 👨‍⚕️ Patient Features
