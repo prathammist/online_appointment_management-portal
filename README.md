@@ -62,7 +62,7 @@ Nodemailer
 
 📦 Installation & Setup
 1️⃣ Clone repository
-git clone https://PrachiShardul07/appointment-portal.git
+git clone https://prathammist/online-appointment-management-portal.git
 cd appointment-portal
 
 2️⃣ Install dependencies
